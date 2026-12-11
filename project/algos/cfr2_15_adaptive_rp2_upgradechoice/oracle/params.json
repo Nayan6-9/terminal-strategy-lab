@@ -1,0 +1,282 @@
+{
+ "_doc": "search_v8 matrix-game params: search_v7 base plus lambda_floor for (1-lambda)*EV_belief + lambda*belief-independent worst_case over the explicit threat set.",
+ "value": {
+  "hp_weight": 100.0,
+  "struct_weight": 0.5,
+  "resource_weight": 0.0,
+  "retained_mp_weight": 4.0,
+  "scout_route_failure_weight": 25.0,
+  "zero_breach_scout_weight": 10.0,
+  "breach_weight": 28.9967,
+  "support_synergy_weight": 0.0,
+  "support_synergy_cap": 8,
+  "sat_threshold": 10.0,
+  "race_weight": 11.6993,
+  "fortress_relax": 2.1471,
+  "fortress_turret_thresh": 8,
+  "lane_weight": 2.9373,
+  "lane_contig_bonus": 0.5,
+  "struct_coeff": {
+   "wall": [
+    3.7909,
+    6.0
+   ],
+   "support": [
+    0.5,
+    10.0
+   ],
+   "turret": [
+    1.3014,
+    14.351
+   ]
+  }
+ },
+ "enumeration": {
+  "max_candidates": 96,
+  "scout_size_fracs": [
+   1.0,
+   0.5
+  ],
+  "demolisher_frac": 1.0,
+  "interceptor_frac": 1.0,
+  "mixed_demo_count": 2,
+  "min_attack_mp": 1.0,
+  "sp_reserve": 0.0,
+  "launchers_center": [
+   [
+    13,
+    0
+   ],
+   [
+    14,
+    0
+   ]
+  ],
+  "launchers_wide": [
+   [
+    7,
+    6
+   ],
+   [
+    20,
+    6
+   ]
+  ],
+  "twoprong": [
+   [
+    13,
+    0
+   ],
+   [
+    14,
+    0
+   ]
+  ]
+ },
+ "opponent": {
+  "phase1_samples": 1,
+  "phase2_samples": 6,
+  "adversarial": true,
+  "pred_def_max_turrets": 8,
+  "pred_def_min_turrets": 1,
+  "pred_density_frac": 0.4835,
+  "fortress_turret_thresh": 8,
+  "sample_scout_shield": 0.0,
+  "n_lane_samples": 3,
+  "forecast_turns": 3,
+  "flood_min_scouts": 8,
+  "opp_attack_mp_frac": 0.9,
+  "opp_launchers": [
+   [
+    13,
+    27
+   ],
+   [
+    14,
+    27
+   ],
+   [
+    7,
+    21
+   ],
+   [
+    20,
+    21
+   ]
+  ],
+  "corner_ping_scouts": 1,
+  "belief_weights": {
+   "prior_br_lane": 0.42,
+   "prior_none": 0.42,
+   "bank": 0.18,
+   "scout_lane": 0.1,
+   "demo_depth": 0.08,
+   "both_corner_ping": 0.05,
+   "maxmp_wave": 0.07,
+   "forecast_flood": 0.04
+  }
+ },
+ "search": {
+  "phase2_top_n": 24,
+  "watchdog_frac": 0.6,
+  "max_rollouts": 2500,
+  "maximin_weight": 0.6,
+  "depth2_enable": true,
+  "depth2_top_n": 8,
+  "depth2_top_n_python": 2,
+  "depth2_blend": 0.6,
+  "seed": 1337,
+  "lambda_floor": 0.0
+ },
+ "cfr": {
+  "_doc": "Deterministic one-step scenario-selector controls. Mobile and stationary threat columns share a completed matrix; no deploy-time policy sampling.",
+  "n_candidates": 24,
+  "threat_columns": [
+   "all"
+  ],
+  "n_mobile_columns": 6,
+  "n_threat_columns": 11,
+  "max_matrix_rollouts": 264,
+  "cfr_iterations": 1400,
+  "opponent_prior_mix": 0.15,
+  "anti_jpaulson_always": false,
+  "sample_vs_argmax": "sample",
+  "seed": 424242,
+  "turn_budget_s": 8.0,
+  "soft_budget_frac": 0.6
+ },
+ "intelligence": {
+  "opening_mode": "pantheon_carpet",
+    "opening_interceptors": 0,
+  "identified_repeats": 3,
+  "repeat_attention_gain": 0.55,
+  "repeat_attention_cap": 4,
+  "thin_evidence_turns": 5,
+  "thin_evidence_security_tau": 0.0,
+  "base_security_tau": 0.0,
+  "identified_security_tau": 0.0,
+  "dense_wave_min": 8,
+  "upgrade_motif_min": 2,
+  "carpet_turret_min": 12,
+  "carpet_front_fraction": 0.65,
+ "feature_count_scale": 32.0,
+ "feature_repeat_scale": 4.0
+ },
+ "observed_wave": {
+  "enable": true,
+  "min_scouts": 8,
+  "lookback_turns": 8,
+  "strategy_scale": 1.25,
+  "belief_weight": 0.8
+ },
+ "scout_static_control": {
+  "enable": true,
+  "min_scouts": 8
+ },
+ "stationary_responses": {
+  "expected_weight": 0.2,
+  "bank_weight": 0.1,
+  "wall_weight": 0.12,
+  "carpet_weight": 0.14,
+  "upgrade_weight": 0.07
+ },
+ "safety": {
+  "max_mobiles_per_player": 192,
+  "max_numeric_abs": 1e+30,
+  "hard_watchdog_frac": 0.75,
+  "submit_reserve_s": 1.0,
+  "alarm_reserve_s": 2.0
+ },
+ "defense_bias": {
+  "enable": true,
+  "neutral_turret_pressure": 2.1789,
+  "neutral_wall_pressure": 10.0,
+  "neutral_turret_efficiency": 2.5555556,
+  "neutral_wall_efficiency": 36.1904762,
+  "turret_weight": 0.5379,
+  "wall_weight": 0.2365,
+  "max_bias": 0.6539,
+  "lambda_floor_add": 0.65,
+  "lambda_floor_cap": 0.55,
+  "cannon_threshold_add": 0.0,
+  "own_struct_survival_add": 0.35,
+  "double_oracle_br_min_bias": 0.1,
+  "full_mp_lane_min_bias": 0.1,
+  "v7_maximin_mode": true
+ },
+ "offense": {
+  "cannon_base_income_mult": 3.1573,
+  "cannon_escalation_income_mult": 0.0,
+  "cannon_max_income_mult": 4.086,
+  "cannon_commit_frac": 0.4596,
+  "cannon_min_scouts": 6,
+  "cannon_min_income_mult": 1.5,
+  "cannon_corridor": 0,
+  "cannon_upgraded": false,
+  "cannon_disposable": true,
+  "bank_suppress_pokes": true
+ },
+ "jpaulson": {
+  "enable": true,
+  "detect_min_upgraded": 14,
+  "detect_min_turrets": 20,
+  "detect_dump_drop": 5.0,
+  "detect_min_dumps": 1,
+  "detect_dump_projected_frac": 0.35,
+  "detect_dump_min_income_mult": 2.0,
+  "detect_max_turn": 19,
+  "detect_min_fixed_waves": 3,
+  "detect_min_wave_scouts": 4,
+  "detect_fixed_lane_share": 0.9593,
+  "detect_min_wave_growth": 2,
+  "prearm_min_upgraded": 8,
+  "prearm_min_dumps": 2,
+  "allow_counterpokes": true,
+  "threat_wave_growth": 1.0,
+  "threat_imminent_fraction": 1.0,
+  "channel_turrets": [],
+  "intercept_tiles": [
+   [
+    13,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    15,
+    1
+   ]
+  ],
+  "intercept_base": 2,
+  "intercept_per_mp": 0.2266,
+  "intercept_max": 32,
+  "intercept_reserve_mp": 0.0,
+  "demo_enable": false,
+  "demo_tiles": [
+   [
+    14,
+    0
+   ],
+   [
+    13,
+    0
+   ]
+  ],
+  "demo_min_surplus_mp": 9.0,
+  "demo_count": 4,
+  "demo_every": 3,
+  "detect_min_supports": 0,
+  "threat_spawn": [
+   13,
+   27
+  ],
+  "threat_belief_weight": 0.9,
+  "prior_mix": 0.35
+ }
+}

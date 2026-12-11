@@ -1,0 +1,174 @@
+[
+  {
+    "algo1": "cfr2",
+    "algo2": "jpaulson_border",
+    "workdir": "strat_zoo/results/cfr2_jpaulson_family_v5/m0002_cfr2_vs_jpaulson_border",
+    "wall_s": 20.05,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 1,
+    "turns": 100,
+    "final_health": [
+      22.0,
+      2.0
+    ],
+    "p1": {
+      "name": "cfr2",
+      "points_scored": 38.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 7684,
+      "sp_spent": 442.0,
+      "mp_spent": 987.0,
+      "mp_spoiled": 52.0,
+      "sp_left": 75.0,
+      "mp_destroyed": 949.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "jpaulson_border",
+      "points_scored": 18.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 1511,
+      "sp_spent": 422.0,
+      "mp_spent": 621.0,
+      "mp_spoiled": 393.4,
+      "sp_left": 117.0,
+      "mp_destroyed": 569.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 56,
+    "replay": "strat_zoo/results/cfr2_jpaulson_family_v5/m0002_cfr2_vs_jpaulson_border/replays/p1-13-07-2026-19-36-56-1783985816595--514039786.replay"
+  },
+  {
+    "algo1": "jpaulson_border",
+    "algo2": "cfr2",
+    "workdir": "strat_zoo/results/cfr2_jpaulson_family_v5/m0003_jpaulson_border_vs_cfr2",
+    "wall_s": 20.3,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 2,
+    "turns": 100,
+    "final_health": [
+      2.0,
+      22.0
+    ],
+    "p1": {
+      "name": "jpaulson_border",
+      "points_scored": 18.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 1563,
+      "sp_spent": 422.0,
+      "mp_spent": 621.0,
+      "mp_spoiled": 393.4,
+      "sp_left": 117.0,
+      "mp_destroyed": 569.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "cfr2",
+      "points_scored": 38.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 7747,
+      "sp_spent": 442.0,
+      "mp_spent": 987.0,
+      "mp_spoiled": 52.0,
+      "sp_left": 75.0,
+      "mp_destroyed": 949.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 56,
+    "replay": "strat_zoo/results/cfr2_jpaulson_family_v5/m0003_jpaulson_border_vs_cfr2/replays/p1-13-07-2026-19-36-56-1783985816594--1770619303.replay"
+  },
+  {
+    "algo1": "cfr2",
+    "algo2": "jpaulson_main",
+    "workdir": "strat_zoo/results/cfr2_jpaulson_family_v5/m0000_cfr2_vs_jpaulson_main",
+    "wall_s": 21.17,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 1,
+    "turns": 100,
+    "final_health": [
+      39.0,
+      38.0
+    ],
+    "p1": {
+      "name": "cfr2",
+      "points_scored": 2.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 7750,
+      "sp_spent": 406.0,
+      "mp_spent": 945.0,
+      "mp_spoiled": 96.7,
+      "sp_left": 96.0,
+      "mp_destroyed": 943.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "jpaulson_main",
+      "points_scored": 1.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 1559,
+      "sp_spent": 404.0,
+      "mp_spent": 625.0,
+      "mp_spoiled": 409.5,
+      "sp_left": 131.0,
+      "mp_destroyed": 624.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 3,
+    "replay": "strat_zoo/results/cfr2_jpaulson_family_v5/m0000_cfr2_vs_jpaulson_main/replays/p1-13-07-2026-19-36-56-1783985816595-94765958.replay"
+  },
+  {
+    "algo1": "jpaulson_main",
+    "algo2": "cfr2",
+    "workdir": "strat_zoo/results/cfr2_jpaulson_family_v5/m0001_jpaulson_main_vs_cfr2",
+    "wall_s": 21.41,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 2,
+    "turns": 100,
+    "final_health": [
+      38.0,
+      39.0
+    ],
+    "p1": {
+      "name": "jpaulson_main",
+      "points_scored": 1.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 1526,
+      "sp_spent": 404.0,
+      "mp_spent": 625.0,
+      "mp_spoiled": 409.5,
+      "sp_left": 131.0,
+      "mp_destroyed": 624.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "cfr2",
+      "points_scored": 2.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 7693,
+      "sp_spent": 406.0,
+      "mp_spent": 945.0,
+      "mp_spoiled": 96.7,
+      "sp_left": 96.0,
+      "mp_destroyed": 943.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 3,
+    "replay": "strat_zoo/results/cfr2_jpaulson_family_v5/m0001_jpaulson_main_vs_cfr2/replays/p1-13-07-2026-19-36-56-1783985816608--899440524.replay"
+  }
+]

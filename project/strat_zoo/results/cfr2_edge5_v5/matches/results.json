@@ -1,0 +1,88 @@
+[
+  {
+    "algo1": "jpaulson_edge5",
+    "algo2": "cfr2",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr2_edge5_v5/matches/m0001_jpaulson_edge5_vs_cfr2",
+    "wall_s": 14.37,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 2,
+    "turns": 57,
+    "final_health": [
+      -4.0,
+      29.0
+    ],
+    "p1": {
+      "name": "jpaulson_edge5",
+      "points_scored": 11.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 367,
+      "sp_spent": 247.0,
+      "mp_spent": 269.0,
+      "mp_spoiled": 97.0,
+      "sp_left": 61.0,
+      "mp_destroyed": 258.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "cfr2",
+      "points_scored": 44.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 4397,
+      "sp_spent": 267.0,
+      "mp_spent": 347.0,
+      "mp_spoiled": 18.8,
+      "sp_left": 165.0,
+      "mp_destroyed": 295.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 55,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr2_edge5_v5/matches/m0001_jpaulson_edge5_vs_cfr2/replays/p1-13-07-2026-19-35-43-1783985743875-1829443792.replay"
+  },
+  {
+    "algo1": "cfr2",
+    "algo2": "jpaulson_edge5",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr2_edge5_v5/matches/m0000_cfr2_vs_jpaulson_edge5",
+    "wall_s": 14.48,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 1,
+    "turns": 57,
+    "final_health": [
+      29.0,
+      -4.0
+    ],
+    "p1": {
+      "name": "cfr2",
+      "points_scored": 44.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 4421,
+      "sp_spent": 267.0,
+      "mp_spent": 347.0,
+      "mp_spoiled": 18.8,
+      "sp_left": 165.0,
+      "mp_destroyed": 295.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "jpaulson_edge5",
+      "points_scored": 11.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 360,
+      "sp_spent": 247.0,
+      "mp_spent": 269.0,
+      "mp_spoiled": 97.0,
+      "sp_left": 61.0,
+      "mp_destroyed": 258.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 55,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr2_edge5_v5/matches/m0000_cfr2_vs_jpaulson_edge5/replays/p1-13-07-2026-19-35-43-1783985743875-670353531.replay"
+  }
+]

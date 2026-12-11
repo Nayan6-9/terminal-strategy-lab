@@ -1,0 +1,12 @@
+[build-system]
+requires = ["maturin>=1.5,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "terminal-rs"
+version = "0.1.0"
+description = "Rust engine + MCTS bindings for the Terminal bot training pipeline"
+requires-python = ">=3.9"
+
+[tool.maturin]
+bindings = "pyo3"

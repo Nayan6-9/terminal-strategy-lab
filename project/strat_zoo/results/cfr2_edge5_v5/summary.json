@@ -1,0 +1,36 @@
+{
+  "by_opponent": {
+    "baseline": {
+      "wins": 0,
+      "games": 0,
+      "win_pct": 0.0,
+      "failures": 0
+    },
+    "starter": {
+      "wins": 0,
+      "games": 0,
+      "win_pct": 0.0,
+      "failures": 0
+    },
+    "jpaulson_edge5": {
+      "wins": 2,
+      "games": 2,
+      "win_pct": 100.0,
+      "failures": 0
+    },
+    "search_v8_l00_hard5": {
+      "wins": 0,
+      "games": 0,
+      "win_pct": 0.0,
+      "failures": 0
+    }
+  },
+  "timing": {
+    "n_turns": 116,
+    "p50_ms": 81,
+    "p99_ms": 119,
+    "max_ms": 120
+  },
+  "total_failures": 0,
+  "params": "/Users/your-user/Dev/terminal/strat_zoo/cfr2/oracle/params.json"
+}

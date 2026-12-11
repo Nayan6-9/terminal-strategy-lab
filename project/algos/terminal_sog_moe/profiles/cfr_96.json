@@ -1,0 +1,8 @@
+{
+  "search": {
+    "max_depth": 2,
+    "cfr_sweeps": 96,
+    "expansion_budget": 3,
+    "forward_top_k": 3
+  }
+}

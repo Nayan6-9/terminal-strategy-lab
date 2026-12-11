@@ -1,0 +1,88 @@
+[
+  {
+    "algo1": "jpaulson_edge5",
+    "algo2": "search_v8_l00_hard5",
+    "workdir": "strat_zoo/results/hard5_edge5_probe/m0001_jpaulson_edge5_vs_search_v8_l00_hard5",
+    "wall_s": 16.54,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 2,
+    "turns": 44,
+    "final_health": [
+      -4.0,
+      40.0
+    ],
+    "p1": {
+      "name": "jpaulson_edge5",
+      "points_scored": 0.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 292,
+      "sp_spent": 184.0,
+      "mp_spent": 147.0,
+      "mp_spoiled": 62.2,
+      "sp_left": 53.0,
+      "mp_destroyed": 147.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "search_v8_l00_hard5",
+      "points_scored": 44.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 8559,
+      "sp_spent": 208.0,
+      "mp_spent": 152.0,
+      "mp_spoiled": 72.3,
+      "sp_left": 155.0,
+      "mp_destroyed": 96.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 44,
+    "replay": "strat_zoo/results/hard5_edge5_probe/m0001_jpaulson_edge5_vs_search_v8_l00_hard5/replays/p1-13-07-2026-19-33-26-1783985606787-665830862.replay"
+  },
+  {
+    "algo1": "search_v8_l00_hard5",
+    "algo2": "jpaulson_edge5",
+    "workdir": "strat_zoo/results/hard5_edge5_probe/m0000_search_v8_l00_hard5_vs_jpaulson_edge5",
+    "wall_s": 16.55,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 1,
+    "turns": 44,
+    "final_health": [
+      40.0,
+      -4.0
+    ],
+    "p1": {
+      "name": "search_v8_l00_hard5",
+      "points_scored": 44.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 8561,
+      "sp_spent": 208.0,
+      "mp_spent": 152.0,
+      "mp_spoiled": 72.3,
+      "sp_left": 155.0,
+      "mp_destroyed": 96.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "jpaulson_edge5",
+      "points_scored": 0.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 275,
+      "sp_spent": 184.0,
+      "mp_spent": 147.0,
+      "mp_spoiled": 62.2,
+      "sp_left": 53.0,
+      "mp_destroyed": 147.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 44,
+    "replay": "strat_zoo/results/hard5_edge5_probe/m0000_search_v8_l00_hard5_vs_jpaulson_edge5/replays/p1-13-07-2026-19-33-26-1783985606779-1236135477.replay"
+  }
+]

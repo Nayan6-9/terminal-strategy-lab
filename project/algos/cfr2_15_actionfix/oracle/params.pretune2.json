@@ -1,0 +1,128 @@
+{
+  "_doc": "search_v6 PRE-RANDOMIZE params (Task A only): search_v4's CMA-ES-tuned config with the offense bank-gate RE-PARAMETERIZED as config-RELATIVE (turns-of-MP-income) instead of absolute MP. The three income-mult values are v4's absolute knobs divided by competition.json's MP income at the wave-firing turns (base 16.79/5, escalation 1.0194/5, max 30/7), so on competition.json behavior is ~identical to v4 but the gate now auto-scales to any config's economy. Stats/costs are NOT here (read from live config). This file is the CMA-ES starting point; the domain-randomized tuner (tools/experiments/searchv6) promotes its best config over this.",
+  "value": {
+    "hp_weight": 100.0,
+    "struct_weight": 0.5167,
+    "resource_weight": 0.1948,
+    "breach_weight": 8.3398,
+    "support_synergy_weight": 0.0,
+    "support_synergy_cap": 8,
+    "sat_threshold": 10.0,
+    "race_weight": 4.2673,
+    "fortress_relax": 1.7457,
+    "fortress_turret_thresh": 8,
+    "lane_weight": 3.463,
+    "lane_contig_bonus": 0.5,
+    "struct_coeff": {
+      "wall": [
+        3.4235,
+        6.0
+      ],
+      "support": [
+        0.5,
+        10.0
+      ],
+      "turret": [
+        3.9443,
+        12.0
+      ]
+    }
+  },
+  "enumeration": {
+    "max_candidates": 96,
+    "scout_size_fracs": [
+      1.0,
+      0.5
+    ],
+    "demolisher_frac": 1.0,
+    "interceptor_frac": 1.0,
+    "mixed_demo_count": 2,
+    "min_attack_mp": 1.2973,
+    "sp_reserve": 0.0,
+    "launchers_center": [
+      [
+        13,
+        0
+      ],
+      [
+        14,
+        0
+      ]
+    ],
+    "launchers_wide": [
+      [
+        7,
+        6
+      ],
+      [
+        20,
+        6
+      ]
+    ],
+    "twoprong": [
+      [
+        13,
+        0
+      ],
+      [
+        14,
+        0
+      ]
+    ]
+  },
+  "opponent": {
+    "phase1_samples": 1,
+    "phase2_samples": 6,
+    "adversarial": true,
+    "pred_def_max_turrets": 8,
+    "pred_def_min_turrets": 1,
+    "pred_density_frac": 0.3,
+    "fortress_turret_thresh": 8,
+    "sample_scout_shield": 0.0,
+    "n_lane_samples": 3,
+    "forecast_turns": 3,
+    "flood_min_scouts": 8,
+    "opp_attack_mp_frac": 0.9,
+    "opp_launchers": [
+      [
+        13,
+        27
+      ],
+      [
+        14,
+        27
+      ],
+      [
+        7,
+        21
+      ],
+      [
+        20,
+        21
+      ]
+    ]
+  },
+  "search": {
+    "phase2_top_n": 24,
+    "watchdog_frac": 0.6,
+    "max_rollouts": 2500,
+    "maximin_weight": 0.6,
+    "depth2_enable": true,
+    "depth2_top_n": 10,
+    "depth2_top_n_python": 2,
+    "depth2_blend": 0.6,
+    "seed": 1337
+  },
+  "offense": {
+    "cannon_base_income_mult": 3.358,
+    "cannon_escalation_income_mult": 0.2039,
+    "cannon_max_income_mult": 4.286,
+    "cannon_commit_frac": 0.8781,
+    "cannon_min_scouts": 6,
+    "cannon_min_income_mult": 0.0,
+    "cannon_corridor": 3,
+    "cannon_upgraded": false,
+    "cannon_disposable": true,
+    "bank_suppress_pokes": true
+  }
+}

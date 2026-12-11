@@ -1,0 +1,16 @@
+{
+  "name": "terminal-heuristic-true-offline-tools",
+  "transport": "stdin-json / stdout-json",
+  "state": "StatefulToolController owns one bounded, per-game public-event ledger.",
+  "tools": [
+    {"name": "opening", "purpose": "Build a config-priced symmetric, route-preserving foundation."},
+    {"name": "lane_analysis", "purpose": "Rank supplied official-path summaries and reject high-risk or repeated-failure lanes."},
+    {"name": "repair", "purpose": "Use exact incoming-breach evidence to densify one threatened corner, damage first."},
+    {"name": "wave_response", "purpose": "Deploy interceptors only after a public large-mobile-wave observation."},
+    {"name": "attack", "purpose": "Bank MP until a credible low-damage route is available; gate demolition on reachable structures."},
+    {"name": "bank", "purpose": "Spend spare SP productively only after both corners are stable."}
+  ],
+  "request": {"config": "live game config", "action_frames": "optional public action frames", "snapshot": "documented BoardSnapshot fields"},
+  "response": {"label": "deterministic decision label", "actions": "ordered build/deploy intents", "tool_trace": "tool reports", "audit": "bounded public state"},
+  "runtime_note": "The submitted direct bot has no runtime tool-server, network, or language-model dependency."
+}

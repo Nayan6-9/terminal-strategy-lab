@@ -1,0 +1,88 @@
+[
+  {
+    "algo1": "spf51_v7",
+    "algo2": "cfr2",
+    "workdir": "strat_zoo/results/cfr2_spf51_v5/m0001_spf51_v7_vs_cfr2",
+    "wall_s": 10.3,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 2,
+    "turns": 40,
+    "final_health": [
+      -20.0,
+      37.0
+    ],
+    "p1": {
+      "name": "spf51_v7",
+      "points_scored": 3.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 2226,
+      "sp_spent": 170.0,
+      "mp_spent": 154.0,
+      "mp_spoiled": 25.8,
+      "sp_left": 94.0,
+      "mp_destroyed": 151.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "cfr2",
+      "points_scored": 60.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 2736,
+      "sp_spent": 207.0,
+      "mp_spent": 130.0,
+      "mp_spoiled": 59.0,
+      "sp_left": 191.0,
+      "mp_destroyed": 56.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 63,
+    "replay": "strat_zoo/results/cfr2_spf51_v5/m0001_spf51_v7_vs_cfr2/replays/p1-13-07-2026-19-36-35-1783985795162-472920247.replay"
+  },
+  {
+    "algo1": "cfr2",
+    "algo2": "spf51_v7",
+    "workdir": "strat_zoo/results/cfr2_spf51_v5/m0000_cfr2_vs_spf51_v7",
+    "wall_s": 10.34,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 1,
+    "turns": 40,
+    "final_health": [
+      37.0,
+      -20.0
+    ],
+    "p1": {
+      "name": "cfr2",
+      "points_scored": 60.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 2767,
+      "sp_spent": 207.0,
+      "mp_spent": 130.0,
+      "mp_spoiled": 59.0,
+      "sp_left": 191.0,
+      "mp_destroyed": 56.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "spf51_v7",
+      "points_scored": 3.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 2187,
+      "sp_spent": 170.0,
+      "mp_spent": 154.0,
+      "mp_spoiled": 25.8,
+      "sp_left": 94.0,
+      "mp_destroyed": 151.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 63,
+    "replay": "strat_zoo/results/cfr2_spf51_v5/m0000_cfr2_vs_spf51_v7/replays/p1-13-07-2026-19-36-35-1783985795162--242795906.replay"
+  }
+]

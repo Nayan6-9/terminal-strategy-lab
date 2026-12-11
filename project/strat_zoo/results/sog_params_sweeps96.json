@@ -1,0 +1,11 @@
+{
+  "search": {
+    "seed": 1337,
+    "n_candidates": 28,
+    "cfr_sweeps": 96,
+    "expansion_budget": 3,
+    "max_depth": 2,
+    "deadline_s": 14.0,
+    "final_policy": "argmax"
+  }
+}

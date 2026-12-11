@@ -1,0 +1,88 @@
+[
+  {
+    "algo1": "cfr",
+    "algo2": "search_v8_l00_hard5",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_hard5_b/matches/m0000_cfr_vs_search_v8_l00_hard5",
+    "wall_s": 30.14,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 1,
+    "turns": 66,
+    "final_health": [
+      26.0,
+      -7.0
+    ],
+    "p1": {
+      "name": "cfr",
+      "points_scored": 47.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 3919,
+      "sp_spent": 290.0,
+      "mp_spent": 417.0,
+      "mp_spoiled": 65.5,
+      "sp_left": 181.0,
+      "mp_destroyed": 370.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "search_v8_l00_hard5",
+      "points_scored": 14.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 15337,
+      "sp_spent": 286.0,
+      "mp_spent": 281.0,
+      "mp_spoiled": 169.0,
+      "sp_left": 224.0,
+      "mp_destroyed": 267.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 61,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_hard5_b/matches/m0000_cfr_vs_search_v8_l00_hard5/replays/p1-13-07-2026-18-54-10-1783983250593--1488573721.replay"
+  },
+  {
+    "algo1": "search_v8_l00_hard5",
+    "algo2": "cfr",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_hard5_b/matches/m0001_search_v8_l00_hard5_vs_cfr",
+    "wall_s": 30.4,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 2,
+    "turns": 66,
+    "final_health": [
+      -7.0,
+      26.0
+    ],
+    "p1": {
+      "name": "search_v8_l00_hard5",
+      "points_scored": 14.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 15352,
+      "sp_spent": 286.0,
+      "mp_spent": 281.0,
+      "mp_spoiled": 169.0,
+      "sp_left": 224.0,
+      "mp_destroyed": 267.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "cfr",
+      "points_scored": 47.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 3928,
+      "sp_spent": 290.0,
+      "mp_spent": 417.0,
+      "mp_spoiled": 65.5,
+      "sp_left": 181.0,
+      "mp_destroyed": 370.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 61,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_hard5_b/matches/m0001_search_v8_l00_hard5_vs_cfr/replays/p1-13-07-2026-18-54-10-1783983250593--874145052.replay"
+  }
+]

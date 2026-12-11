@@ -1,0 +1,88 @@
+.DS_Store
+**/.DS_Store
+*.replay
+__pycache__/
+*.py[cod]
+*.orig
+
+# Local tool state and imported replay corpora
+/.agents/
+/.codex/
+/online-replays/
+/online-replays2/
+/RESUME_*.md
+.claude/
+
+# Session experiment tree + report (castle mode was merged into cfr2_flood; local only)
+/strat_zoo/cfr2_flood_v91/
+/V91_REPORT.md
+/*_REPORT.md
+
+# Generated evaluation / match artifacts
+/results/
+/strat_zoo/results/
+*.log
+*.out
+*.err
+*.pid
+*.tmp
+
+# Local research algos/ live in-repo; ignore only caches/artifacts inside it
+algos/**/__pycache__/
+algos/**/*.pyc
+
+dist/*
+!dist/.gitkeep
+
+# Generated submission/archive bundles
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+/submission/latest_best_*_upload/
+.rsync-partial/
+**/.*.??????
+*/.idea/*
+
+# Local Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# rust / training artifacts
+rust-algo/target/
+py-bindings/target/
+Cargo.lock
+training/checkpoints/
+training/data/
+!scripts/test_replay.replay
+py-bindings/dist/
+
+errorFile*
+
+# Large local corpora / caches (kept on disk, not in git)
+/reference/
+/data/
+/tmp/
+/Users/
+/Users 2/
+/C1GamesStarterKit/
+/replays/
+/research/
+tools/ml/
+tools/ml2/
+tools/_scratch/
+strat_zoo/results/
+strat_zoo/loss_replays/
+strat_zoo/cb_losses/
+**/rustnet/target/
+**/*.pt
+
+# Generated match results; keep human-authored cleanup audit + upload packages
+/results/*
+!/results/repo_cleanup_audit.md
+!/results/submissions/
+!/results/submissions/**
+!/results/submissions/**/*.zip

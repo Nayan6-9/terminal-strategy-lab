@@ -1,0 +1,174 @@
+[
+  {
+    "algo1": "jpaulson_edge5",
+    "algo2": "cfr2",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr2_target_final/matches/m0001_jpaulson_edge5_vs_cfr2",
+    "wall_s": 16.19,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 2,
+    "turns": 57,
+    "final_health": [
+      -4.0,
+      29.0
+    ],
+    "p1": {
+      "name": "jpaulson_edge5",
+      "points_scored": 11.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 376,
+      "sp_spent": 247.0,
+      "mp_spent": 269.0,
+      "mp_spoiled": 97.0,
+      "sp_left": 61.0,
+      "mp_destroyed": 258.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "cfr2",
+      "points_scored": 44.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 5869,
+      "sp_spent": 267.0,
+      "mp_spent": 347.0,
+      "mp_spoiled": 18.8,
+      "sp_left": 165.0,
+      "mp_destroyed": 295.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 55,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr2_target_final/matches/m0001_jpaulson_edge5_vs_cfr2/replays/p1-13-07-2026-19-38-13-1783985893313-1700303775.replay"
+  },
+  {
+    "algo1": "cfr2",
+    "algo2": "jpaulson_edge5",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr2_target_final/matches/m0000_cfr2_vs_jpaulson_edge5",
+    "wall_s": 16.48,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 1,
+    "turns": 57,
+    "final_health": [
+      29.0,
+      -4.0
+    ],
+    "p1": {
+      "name": "cfr2",
+      "points_scored": 44.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 5873,
+      "sp_spent": 267.0,
+      "mp_spent": 347.0,
+      "mp_spoiled": 18.8,
+      "sp_left": 165.0,
+      "mp_destroyed": 295.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "jpaulson_edge5",
+      "points_scored": 11.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 376,
+      "sp_spent": 247.0,
+      "mp_spent": 269.0,
+      "mp_spoiled": 97.0,
+      "sp_left": 61.0,
+      "mp_destroyed": 258.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 55,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr2_target_final/matches/m0000_cfr2_vs_jpaulson_edge5/replays/p1-13-07-2026-19-38-13-1783985893292--1755112793.replay"
+  },
+  {
+    "algo1": "search_v8_l00_hard5",
+    "algo2": "cfr2",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr2_target_final/matches/m0003_search_v8_l00_hard5_vs_cfr2",
+    "wall_s": 23.69,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 2,
+    "turns": 60,
+    "final_health": [
+      0.0,
+      26.0
+    ],
+    "p1": {
+      "name": "search_v8_l00_hard5",
+      "points_scored": 14.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 13478,
+      "sp_spent": 262.0,
+      "mp_spent": 272.0,
+      "mp_spoiled": 119.4,
+      "sp_left": 45.0,
+      "mp_destroyed": 252.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "cfr2",
+      "points_scored": 40.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 5837,
+      "sp_spent": 276.0,
+      "mp_spent": 384.0,
+      "mp_spoiled": 17.8,
+      "sp_left": 145.0,
+      "mp_destroyed": 310.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 54,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr2_target_final/matches/m0003_search_v8_l00_hard5_vs_cfr2/replays/p1-13-07-2026-19-38-13-1783985893307--507945306.replay"
+  },
+  {
+    "algo1": "cfr2",
+    "algo2": "search_v8_l00_hard5",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr2_target_final/matches/m0002_cfr2_vs_search_v8_l00_hard5",
+    "wall_s": 23.85,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 1,
+    "turns": 60,
+    "final_health": [
+      26.0,
+      0.0
+    ],
+    "p1": {
+      "name": "cfr2",
+      "points_scored": 40.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 5986,
+      "sp_spent": 276.0,
+      "mp_spent": 384.0,
+      "mp_spoiled": 17.8,
+      "sp_left": 145.0,
+      "mp_destroyed": 310.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "search_v8_l00_hard5",
+      "points_scored": 14.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 13487,
+      "sp_spent": 262.0,
+      "mp_spent": 272.0,
+      "mp_spoiled": 119.4,
+      "sp_left": 45.0,
+      "mp_destroyed": 252.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 54,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr2_target_final/matches/m0002_cfr2_vs_search_v8_l00_hard5/replays/p1-13-07-2026-19-38-13-1783985893315-235836130.replay"
+  }
+]

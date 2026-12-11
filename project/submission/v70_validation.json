@@ -1,0 +1,79 @@
+{
+  "checkpoint": "cfr2_flood-v70",
+  "canonical_source": "strat_zoo/cfr2_flood",
+  "config": {
+    "path": "game-configs.json",
+    "sha256": "cef24230754c02edc9117d2be1ed9aed8f6370ee3b7825f627defaadb15f85fd"
+  },
+  "source_integrity": {
+    "algo_strategy_sha256": "10f0af41c5db3464b2ba1080155f535a75c82ce9a30668edfb842c624f3fde43",
+    "params_sha256": "f26ef006760987b40c7722dcd91877764c20e9bc36e54269994508049909c425"
+  },
+  "tests": {
+    "command": "python3 -m pytest -q strat_zoo/cfr2_flood/tests",
+    "passed": 40,
+    "failed": 0
+  },
+  "widened_gate": {
+    "record": "30-0",
+    "opponents_beaten": 15,
+    "opponents_total": 15,
+    "errors": 0,
+    "opponents": [
+      "accel_def",
+      "demen_lam_new4",
+      "dwei_zeta_v10",
+      "ericxin_horizon3",
+      "jpaulson_border",
+      "jpaulson_edge5",
+      "jpaulson_main",
+      "lostkids_2l",
+      "midwest_funnel",
+      "mymg70_pinkvenom",
+      "owenz_sakura_v4",
+      "pangdx_funnel_midwest",
+      "simon_5_5",
+      "snorkeldink_v3_3",
+      "spf51_v7"
+    ]
+  },
+  "additional_verified": {
+    "submission/1c": {
+      "record": "2-0",
+      "turns": 100,
+      "health_each_seat": [27, 11]
+    },
+    "lostkids_2l": {
+      "record": "2-0",
+      "turns": 21,
+      "health_each_seat": [4, -9]
+    },
+    "snorkeldink_v3_3": {
+      "record": "2-0",
+      "turns": 44,
+      "health_each_seat": [24, -4]
+    }
+  },
+  "confirmed_blockers": {
+    "dwei_mew1": {
+      "record": "0-2",
+      "turns": 70,
+      "health_each_seat": [-13, 17]
+    },
+    "dwei_phi_2": {
+      "record": "0-2",
+      "turns": 60,
+      "health_each_seat": [-5, 12]
+    },
+    "demen_gg": {
+      "record": "0-2",
+      "turns": 100,
+      "health_each_seat": [14, 28]
+    }
+  },
+  "caveats": [
+    "The all-40-opponent v70 revalidation was partial and is not a completed gate.",
+    "accel_def3 needs an isolated rerun after two host-overload timeouts.",
+    "No local 4c implementation is present; only submission/1c is available."
+  ]
+}

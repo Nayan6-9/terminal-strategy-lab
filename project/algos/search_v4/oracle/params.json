@@ -1,0 +1,127 @@
+{
+  "_doc": "ALL tunable knobs for search_v3 (the CMA-ES optimizer surface). Loaded at algo start. Stats/costs are NOT here (read from live config); only strategy weights, caps, and budgets. HP weight anchored at 100 (turn-100 HP tiebreak). v2 knobs: value.race_weight/fortress_relax (#8), opponent.pred_density_frac/n_lane_samples/sample_scout_shield/forecast_turns (#1/#4/#5/#7), search.maximin_weight (#1). v3: search.depth2_* = compiled-core-powered +1-turn lookahead (blend 0.6*s1+0.4*s2); value.lane_weight (#9 channeling) kept LOW (2.0) after ablation showed a strong one-sided defensive bonus turtles and loses the race vs rotating attackers (mymg70); enumeration.max_candidates + search.phase2_top_n WIDENED (the 40x core affords it) but opponent.phase2_samples/n_lane_samples kept at v2 levels (widening the adversarial maximin column set over-turtles).",
+  "value": {
+    "hp_weight": 100.0,
+    "struct_weight": 0.5167,
+    "resource_weight": 0.1948,
+    "breach_weight": 8.3398,
+    "support_synergy_weight": 0.0,
+    "support_synergy_cap": 8,
+    "sat_threshold": 10.0,
+    "race_weight": 4.2673,
+    "fortress_relax": 1.7457,
+    "fortress_turret_thresh": 8,
+    "lane_weight": 3.463,
+    "lane_contig_bonus": 0.5,
+    "struct_coeff": {
+      "wall": [
+        3.4235,
+        6.0
+      ],
+      "support": [
+        0.5,
+        10.0
+      ],
+      "turret": [
+        3.9443,
+        12.0
+      ]
+    }
+  },
+  "enumeration": {
+    "max_candidates": 96,
+    "scout_size_fracs": [
+      1.0,
+      0.5
+    ],
+    "demolisher_frac": 1.0,
+    "interceptor_frac": 1.0,
+    "mixed_demo_count": 2,
+    "min_attack_mp": 1.2973,
+    "sp_reserve": 0.0,
+    "launchers_center": [
+      [
+        13,
+        0
+      ],
+      [
+        14,
+        0
+      ]
+    ],
+    "launchers_wide": [
+      [
+        7,
+        6
+      ],
+      [
+        20,
+        6
+      ]
+    ],
+    "twoprong": [
+      [
+        13,
+        0
+      ],
+      [
+        14,
+        0
+      ]
+    ]
+  },
+  "opponent": {
+    "phase1_samples": 1,
+    "phase2_samples": 6,
+    "adversarial": true,
+    "pred_def_max_turrets": 8,
+    "pred_def_min_turrets": 1,
+    "pred_density_frac": 0.3,
+    "fortress_turret_thresh": 8,
+    "sample_scout_shield": 0.0,
+    "n_lane_samples": 3,
+    "forecast_turns": 3,
+    "flood_min_scouts": 8,
+    "opp_attack_mp_frac": 0.9,
+    "opp_launchers": [
+      [
+        13,
+        27
+      ],
+      [
+        14,
+        27
+      ],
+      [
+        7,
+        21
+      ],
+      [
+        20,
+        21
+      ]
+    ]
+  },
+  "search": {
+    "phase2_top_n": 24,
+    "watchdog_frac": 0.6,
+    "max_rollouts": 2500,
+    "maximin_weight": 0.6,
+    "depth2_enable": true,
+    "depth2_top_n": 10,
+    "depth2_top_n_python": 2,
+    "depth2_blend": 0.6,
+    "seed": 1337
+  },
+  "offense": {
+    "cannon_base_mp": 16.79,
+    "cannon_escalation": 1.0194,
+    "cannon_max_mp": 30.0,
+    "cannon_commit_frac": 0.8781,
+    "cannon_min_scouts": 6,
+    "cannon_corridor": 3,
+    "cannon_upgraded": false,
+    "cannon_disposable": true,
+    "bank_suppress_pokes": true
+  }
+}

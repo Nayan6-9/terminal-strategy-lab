@@ -1,0 +1,260 @@
+[
+  {
+    "algo1": "starter",
+    "algo2": "cfr",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_starter/matches/m0003_starter_vs_cfr",
+    "wall_s": 8.71,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 2,
+    "turns": 26,
+    "final_health": [
+      -4.0,
+      38.0
+    ],
+    "p1": {
+      "name": "starter",
+      "points_scored": 2.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 278,
+      "sp_spent": 48.0,
+      "mp_spent": 69.0,
+      "mp_spoiled": 11.3,
+      "sp_left": 32.0,
+      "mp_destroyed": 67.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "cfr",
+      "points_scored": 44.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 1548,
+      "sp_spent": 138.0,
+      "mp_spent": 60.0,
+      "mp_spoiled": 26.5,
+      "sp_left": 132.0,
+      "mp_destroyed": 16.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 46,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_starter/matches/m0003_starter_vs_cfr/replays/p1-13-07-2026-18-52-20-1783983140050-924502284.replay"
+  },
+  {
+    "algo1": "starter",
+    "algo2": "cfr",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_starter/matches/m0001_starter_vs_cfr",
+    "wall_s": 8.74,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 2,
+    "turns": 26,
+    "final_health": [
+      -4.0,
+      38.0
+    ],
+    "p1": {
+      "name": "starter",
+      "points_scored": 2.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 263,
+      "sp_spent": 48.0,
+      "mp_spent": 69.0,
+      "mp_spoiled": 11.3,
+      "sp_left": 32.0,
+      "mp_destroyed": 67.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "cfr",
+      "points_scored": 44.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 1565,
+      "sp_spent": 138.0,
+      "mp_spent": 60.0,
+      "mp_spoiled": 26.5,
+      "sp_left": 132.0,
+      "mp_destroyed": 16.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 46,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_starter/matches/m0001_starter_vs_cfr/replays/p1-13-07-2026-18-52-20-1783983140047-165128904.replay"
+  },
+  {
+    "algo1": "cfr",
+    "algo2": "starter",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_starter/matches/m0002_cfr_vs_starter",
+    "wall_s": 8.77,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 1,
+    "turns": 26,
+    "final_health": [
+      39.0,
+      -4.0
+    ],
+    "p1": {
+      "name": "cfr",
+      "points_scored": 44.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 1562,
+      "sp_spent": 138.0,
+      "mp_spent": 60.0,
+      "mp_spoiled": 26.5,
+      "sp_left": 132.0,
+      "mp_destroyed": 16.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "starter",
+      "points_scored": 1.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 276,
+      "sp_spent": 48.0,
+      "mp_spent": 69.0,
+      "mp_spoiled": 11.3,
+      "sp_left": 32.0,
+      "mp_destroyed": 68.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 45,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_starter/matches/m0002_cfr_vs_starter/replays/p1-13-07-2026-18-52-20-1783983140046--631854634.replay"
+  },
+  {
+    "algo1": "cfr",
+    "algo2": "starter",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_starter/matches/m0000_cfr_vs_starter",
+    "wall_s": 8.83,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 1,
+    "turns": 26,
+    "final_health": [
+      38.0,
+      -4.0
+    ],
+    "p1": {
+      "name": "cfr",
+      "points_scored": 44.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 1555,
+      "sp_spent": 138.0,
+      "mp_spent": 60.0,
+      "mp_spoiled": 26.5,
+      "sp_left": 132.0,
+      "mp_destroyed": 16.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "starter",
+      "points_scored": 2.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 274,
+      "sp_spent": 48.0,
+      "mp_spent": 69.0,
+      "mp_spoiled": 11.3,
+      "sp_left": 32.0,
+      "mp_destroyed": 67.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 46,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_starter/matches/m0000_cfr_vs_starter/replays/p1-13-07-2026-18-52-20-1783983140051--1184321762.replay"
+  },
+  {
+    "algo1": "starter",
+    "algo2": "cfr",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_starter/matches/m0005_starter_vs_cfr",
+    "wall_s": 8.22,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 2,
+    "turns": 26,
+    "final_health": [
+      -4.0,
+      38.0
+    ],
+    "p1": {
+      "name": "starter",
+      "points_scored": 2.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 266,
+      "sp_spent": 48.0,
+      "mp_spent": 69.0,
+      "mp_spoiled": 11.3,
+      "sp_left": 32.0,
+      "mp_destroyed": 67.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "cfr",
+      "points_scored": 44.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 1374,
+      "sp_spent": 138.0,
+      "mp_spent": 60.0,
+      "mp_spoiled": 26.5,
+      "sp_left": 132.0,
+      "mp_destroyed": 16.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 46,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_starter/matches/m0005_starter_vs_cfr/replays/p1-13-07-2026-18-52-28-1783983148597-784349358.replay"
+  },
+  {
+    "algo1": "cfr",
+    "algo2": "starter",
+    "workdir": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_starter/matches/m0004_cfr_vs_starter",
+    "wall_s": 8.27,
+    "engine_rc": 0,
+    "timed_out": false,
+    "ok": true,
+    "winner": 1,
+    "turns": 26,
+    "final_health": [
+      36.0,
+      -4.0
+    ],
+    "p1": {
+      "name": "cfr",
+      "points_scored": 44.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 1370,
+      "sp_spent": 138.0,
+      "mp_spent": 60.0,
+      "mp_spoiled": 26.5,
+      "sp_left": 132.0,
+      "mp_destroyed": 16.0,
+      "time_damage_taken": 0
+    },
+    "p2": {
+      "name": "starter",
+      "points_scored": 4.0,
+      "crashed": false,
+      "timeout_death": false,
+      "computation_time_ms": 258,
+      "sp_spent": 48.0,
+      "mp_spent": 69.0,
+      "mp_spoiled": 11.3,
+      "sp_left": 32.0,
+      "mp_destroyed": 65.0,
+      "time_damage_taken": 0
+    },
+    "n_breaches": 48,
+    "replay": "/Users/your-user/Dev/terminal/strat_zoo/results/cfr_final_argmax_starter/matches/m0004_cfr_vs_starter/replays/p1-13-07-2026-18-52-28-1783983148575-1373376533.replay"
+  }
+]

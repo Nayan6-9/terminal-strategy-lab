@@ -1,0 +1,84 @@
+{
+  "challenger": "cfr2_snork",
+  "score": 14,
+  "n": 15,
+  "errors": 0,
+  "per_opponent": {
+    "accel_def": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "demen_lam_new4": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "dwei_zeta_v10": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "ericxin_horizon3": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "jpaulson_border": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "jpaulson_edge5": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "jpaulson_main": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "lostkids_2l": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "midwest_funnel": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "mymg70_pinkvenom": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "owenz_sakura_v4": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "pangdx_funnel_midwest": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "simon_5_5": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    },
+    "snorkeldink_v3_3": {
+      "W": 0,
+      "L": 6,
+      "err": 0
+    },
+    "spf51_v7": {
+      "W": 6,
+      "L": 0,
+      "err": 0
+    }
+  },
+  "seconds": 133.91601586341858
+}

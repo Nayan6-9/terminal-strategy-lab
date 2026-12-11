@@ -1,0 +1,17 @@
+* text eol=lf
+
+*.jar binary
+
+*.exe binary
+
+*scripts/zipalgo_mac binary
+
+*scripts/zipalgo_linux binary
+
+*.so binary
+# Flat neural-network weights are arbitrary bytes and must never be
+# line-ending normalized during stash, checkout, or merge operations.
+rust-algo/crates/nn/weights.bin binary
+
+
+*.zip binary

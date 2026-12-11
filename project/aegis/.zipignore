@@ -1,0 +1,7 @@
+README.md
+*.ps1
+*/documentation/*
+*/.git/*
+*/__pycache__/*
+*.pyc
+params.json.example

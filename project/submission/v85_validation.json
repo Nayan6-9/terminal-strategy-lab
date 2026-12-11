@@ -1,0 +1,42 @@
+{
+  "checkpoint": "v85",
+  "date": "2026-07-16",
+  "source": "strat_zoo/cfr2_flood",
+  "config": "game-configs.json",
+  "config_sha256": "cef24230754c02edc9117d2be1ed9aed8f6370ee3b7825f627defaadb15f85fd",
+  "source_hashes": {
+    "algo_strategy.py": "93a09ab6421d44eb3d462a909e60503228f811c6938d1260fa5dd4048065f61f",
+    "oracle/adapter.py": "d33449be76675be06613d6ba6a605fea3c89f05ebf5ddd3745669a5fc885d5e1",
+    "oracle/enumerator.py": "b9fd3242342df4642a27c4725eda136eb904f42a24ec22577cddd9c09ef50543",
+    "oracle/params.json": "d25f63e4d2864f4a97838f55050f50ca08f9f5397b3fe2e0505b16c82e09e3b0"
+  },
+  "package_archive_sha256": "ecf2fe8cf60af9d55a7eef4310877ee91480c6ffe028c8520097b661b9c73fdb",
+  "changes_since_v70": [
+    "hard path invariant: scout rows require a real target-edge path; demolishers may siege an enemy-sealed target edge; zero mobile self-destructs in all inspected replays",
+    "staged corridor protection/release (_protect_attack_corridors) with reroute, owned-cut release, and siege-persistent reservation",
+    "failed-scout telemetry with opportunistic doubled recommit",
+    "post-wave strike window in _damaging_scout_cadence_reserve_due: with a full cannon bank, offense rows stay available in the first half of a learned enemy wave cycle (fixes terminal passive death vs recurring scout cadences)",
+    "search scaling: n_candidates 20->24, max_matrix_rollouts 168->512 (full untrimmed matrix), cfr_iterations 1400->4200",
+    "turn_budget_s 8.0->4.0 as production protection (5s single-CPU limit)"
+  ],
+  "unit_tests": "51 passed",
+  "results": {
+    "vs_v70_control_mirror": {"record": "2-0", "detail": "19 to -4, turn 43, both seats"},
+    "widened_gate_15": {"record": "30-0", "errors": 0, "file": "results/v85-widened-gate.json"},
+    "accel_def3": {"record": "2-0", "detail": "28 to 0, turn 22 both seats (v70: unresolved)"},
+    "lostkids_2l": {"record": "2-0 (v84 run)", "detail": "4/-5 t26, 5/-2 t25"},
+    "snorkeldink_v3_3": {"record": "2-0 (v84 run)", "detail": "24 to -4, turn 44 both seats"},
+    "jpaulson_edge5": {"record": "2-0", "detail": "30 to -8, turn 40 both seats (pinned bench game)"},
+    "mymg70_tk421": {"record": "2-0 (v84 isolated run)", "detail": "30 to -1, turn 65 both seats; slow games need >900s wall"},
+    "pangdx_2l_adpt": {"record": "1-1", "detail": "win 24/-1 t58, loss -8/20 t72 (v70 baseline: 0-2)"},
+    "dwei_mew1": {"record": "0-2", "detail": "-3 vs 30, t36 both seats (v70 also 0-2)"},
+    "dwei_phi_2": {"record": "0-2", "detail": "-3 vs 28, t68 both seats (v70 also 0-2)"},
+    "demen_gg": {"record": "0-2", "detail": "-1 vs 28, t38 both seats (v70 lost t100 tiebreak)"},
+    "all40_sweep_v84": {"record": "71W-7L-2E raw; after isolated reruns: 37/40 opponents 2-0, pangdx 1-1, mew/phi/demen 0-2", "file": "results/v84-zoo-sweep.json"},
+    "all40_sweep_v85": {"file": "results/v85-zoo-sweep.json", "note": "confirmatory run"}
+  },
+  "production_timing": {
+    "constraint": "~1 CPU thread, 5s soft turn limit in production docker",
+    "pinned_single_core_bench": "worst turn 799ms, zero cut turns, zero time damage, identical game line to multi-core (results/v85-pinned-bench)"
+  }
+}

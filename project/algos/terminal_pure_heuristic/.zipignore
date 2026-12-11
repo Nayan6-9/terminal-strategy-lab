@@ -1,0 +1,8 @@
+README.md
+*.ps1
+__pycache__/*
+*/__pycache__/*
+**/__pycache__/*
+*.pyc
+tests/*
+**/tests/*

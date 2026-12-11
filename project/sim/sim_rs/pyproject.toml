@@ -1,0 +1,14 @@
+# Optional maturin build metadata. The primary build path is plain `cargo build --release`
+# + rename of the cdylib to `sim_rs*.so` (see tools/experiments/compiled/build_core.sh),
+# which needs no pip step. maturin is supported too: `maturin build --release`.
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "sim_rs"
+requires-python = ">=3.9"
+version = "0.1.0"
+
+[tool.maturin]
+features = ["pyo3/extension-module"]

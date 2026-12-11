@@ -1,0 +1,94 @@
+[
+  {
+    "algo1": "sog_moe",
+    "algo2": "snorkeldink_v3_3",
+    "engine_rc": 0,
+    "final_health": [
+      -1.0,
+      40.0
+    ],
+    "game": 0,
+    "n_breaches": 41,
+    "ok": true,
+    "opponent": "algos/zoo/snorkeldink_v3_3",
+    "p1": {
+      "computation_time_ms": 2364,
+      "crashed": false,
+      "mp_destroyed": 122.0,
+      "mp_spent": 122.0,
+      "mp_spoiled": 40.9,
+      "name": "sog_moe",
+      "points_scored": 0.0,
+      "sp_left": 25.0,
+      "sp_spent": 160.0,
+      "time_damage_taken": 0,
+      "timeout_death": false
+    },
+    "p2": {
+      "computation_time_ms": 249,
+      "crashed": false,
+      "mp_destroyed": 33.0,
+      "mp_spent": 156.0,
+      "mp_spoiled": 14.9,
+      "name": "snorkeldink_v3_3",
+      "points_scored": 41.0,
+      "sp_left": 123.0,
+      "sp_spent": 130.0,
+      "time_damage_taken": 0,
+      "timeout_death": false
+    },
+    "replay": "strat_zoo/results/sog_moe_snorkel/snorkeldink_v3_3/p1_0/replays/p1-13-07-2026-20-07-01-1783987621501--1468344419.replay",
+    "side": "p1",
+    "timed_out": false,
+    "turns": 38,
+    "wall_s": 9.86,
+    "winner": 2,
+    "workdir": "strat_zoo/results/sog_moe_snorkel/snorkeldink_v3_3/p1_0"
+  },
+  {
+    "algo1": "snorkeldink_v3_3",
+    "algo2": "sog_moe",
+    "engine_rc": 0,
+    "final_health": [
+      40.0,
+      -1.0
+    ],
+    "game": 0,
+    "n_breaches": 41,
+    "ok": true,
+    "opponent": "algos/zoo/snorkeldink_v3_3",
+    "p1": {
+      "computation_time_ms": 278,
+      "crashed": false,
+      "mp_destroyed": 33.0,
+      "mp_spent": 156.0,
+      "mp_spoiled": 14.9,
+      "name": "snorkeldink_v3_3",
+      "points_scored": 41.0,
+      "sp_left": 123.0,
+      "sp_spent": 130.0,
+      "time_damage_taken": 0,
+      "timeout_death": false
+    },
+    "p2": {
+      "computation_time_ms": 2378,
+      "crashed": false,
+      "mp_destroyed": 122.0,
+      "mp_spent": 122.0,
+      "mp_spoiled": 40.9,
+      "name": "sog_moe",
+      "points_scored": 0.0,
+      "sp_left": 25.0,
+      "sp_spent": 160.0,
+      "time_damage_taken": 0,
+      "timeout_death": false
+    },
+    "replay": "strat_zoo/results/sog_moe_snorkel/snorkeldink_v3_3/p2_0/replays/p1-13-07-2026-20-07-01-1783987621501-2050756200.replay",
+    "side": "p2",
+    "timed_out": false,
+    "turns": 38,
+    "wall_s": 9.88,
+    "winner": 1,
+    "workdir": "strat_zoo/results/sog_moe_snorkel/snorkeldink_v3_3/p2_0"
+  }
+]

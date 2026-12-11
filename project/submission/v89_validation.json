@@ -1,0 +1,36 @@
+{
+ "version": "v89",
+ "date": "2026-07-17",
+ "machine": "i7-14700 (new box)",
+ "base": "v88 (9f4f6c2f...)",
+ "changes": [
+  "alpha-strike tell: enemy healthy stationary self-removals at turn start + launch bank -> corridor-constrained single/pair wave hypotheses priced by exact sim",
+  "futile interceptor screens stripped on tell turns unless they blunt every hypothesized wave shape",
+  "sim-priced corner patch offered as its own candidate row (tell_patch)",
+  "tell wave hypotheses added as CFR threat columns (belief_weight 2.0)",
+  "BUG FIX: _mobile_screen_demonstrably_ineffective no longer retires all screens from a no-enemy interceptor turn (v88 retired ALL screens at t0 in every mew-class game)",
+  "n=2 all-in scout wave escalation: two consecutive zero-breach all-ins raise next wave floor to 1.25x failed size, capped at 3.5x income"
+ ],
+ "unit_tests": "62 passed",
+ "gates": {
+  "v85_control_mirror": "2-0 (30/-4 t44, identical to v88 line)",
+  "dwei_phi_2": "2-0 (19/-19 t93)",
+  "lostkids_2l": "2-0 (4/-2 t22)",
+  "jpaulson_edge5": "2-0 (16/-18 t44)",
+  "snorkeldink_v3_3": "2-0 (11/-2 t51)",
+  "accel_def3": "2-0 (30/0 t22)",
+  "mymg70_tk421": "2-0 (30/-7 t22)",
+  "demen_gg": "2-0 (11/-7 t56, identical to v88 line)",
+  "pangdx_2l_adpt": "6-0 (22/-7 t46; v88 was noisy 0-2..2-0)",
+  "dwei_mew1": "0-2 (-10/26 t42; v88 was -13/25 t70; wave-1 now stopped by tell patch)"
+ },
+ "pinned_single_core_bench": "E-core taskset -c 26 RAYON_NUM_THREADS=1 vs edge5: worst turn 382 ms, 0 cuts, identical line (results/v89k-pinned-bench)",
+ "archive_sha256": "7441990a17cd8e0f562ea7df5e9489f037995560434b1880c91d98e3e1085d69",
+ "source_hashes": {
+  "algo_strategy.py": "810457fbb1e9c5cda9d60866a85430a93dc588b70c20f7cba3857d4dbbc4beb8",
+  "oracle/enumerator.py": "99d34cb60773c5e3c7f5f310888ae000bca21e5e486684e27d24a58e74628865",
+  "oracle/value.py": "c6f488f08d73dde36baa31134a680b35ebb575186fa8101a9a19ba43f44a171d",
+  "oracle/adapter.py": "2cd17669c702c0068d669d0fd2eb6d6260fc97a50fb9224b7e7dac2f46be415d",
+  "oracle/params.json": "eb03c6af8a30585ed5d1eb25b563f09ed104c6b8b13c3926d0bdeb027760cea3"
+ }
+}

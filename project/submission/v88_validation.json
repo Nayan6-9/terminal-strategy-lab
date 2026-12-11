@@ -1,0 +1,39 @@
+{
+  "checkpoint": "v88",
+  "date": "2026-07-17",
+  "source": "strat_zoo/cfr2_flood",
+  "config": "game-configs.json",
+  "config_sha256": "cef24230754c02edc9117d2be1ed9aed8f6370ee3b7825f627defaadb15f85fd",
+  "source_hashes": {
+    "algo_strategy.py": "9f4f6c2f3e36fedc6b3edb542e804882eae51cc05ae55777c624883589e362fa",
+    "oracle/enumerator.py": "99d34cb60773c5e3c7f5f310888ae000bca21e5e486684e27d24a58e74628865",
+    "oracle/value.py": "c6f488f08d73dde36baa31134a680b35ebb575186fa8101a9a19ba43f44a171d",
+    "oracle/adapter.py": "2cd17669c702c0068d669d0fd2eb6d6260fc97a50fb9224b7e7dac2f46be415d",
+    "oracle/params.json": "eb03c6af8a30585ed5d1eb25b563f09ed104c6b8b13c3926d0bdeb027760cea3"
+  },
+  "package_archive_sha256": "8c50831d751e98dcd285ced4672d12b84a164d3c4cde86c3dabec58063cdd207",
+  "changes_since_v85": [
+    "repair-aware siege pricing: enemy structure damage discounted by their rebuild capacity (SP bank + one round income) for rows with zero breaches (oracle/value.py, repair_discount=1.0)",
+    "massed scout seal-crack: >=12 scouts may deliberately self-destruct into an enemy-sealed target edge when our half is connected (SCOUT_SEAL_CRACK_MIN); friendly pockets stay illegal",
+    "crack-lane failure suppression: two >=8-scout zero-breach waves from a tile suppress it for 12 turns (n=2, suppression only, never rotation)",
+    "same-turn demolisher+scout 'mixed' waves removed (user ban: scouts outrun demolishers)",
+    "SP hoard sink: at turn>=20 with SP>=45, all rows extend a 13-support upgraded shield farm + 2 turrets (a real game hoarded 366 SP with unshielded waves)",
+    "echelon scout wave atom: vanguard third on a shorter path self-destructs on the blocker in-phase, main body runs through before repair (user-proposed)",
+    "NOT included: lane rotation (broke corridor siege), global heavy cannon params, escalating cannon threshold (phi converts without it), crack mass bar"
+  ],
+  "unit_tests": "54 passed",
+  "results": {
+    "vs_v85_control_mirror": {"record": "2-0", "detail": "30 to -4, turn 44 both seats"},
+    "dwei_phi_2": {"record": "2-0", "detail": "18/-10 t45 both seats — CONVERTED (v85: 0-2)"},
+    "demen_gg": {"record": "2-0", "detail": "11/-7 t56 both seats — CONVERTED (v85: 0-2)"},
+    "lostkids_2l": {"record": "2-0", "detail": "4/-1 t21 both seats"},
+    "jpaulson_edge5": {"record": "2-0", "detail": "18/0 t40 both seats"},
+    "dwei_mew1": {"record": "0-2", "detail": "-13 vs 25, t70 (v85 died t36 at -3/30) — last remaining blocker"},
+    "note": "per user instruction the final build ran a trimmed gate (mirror, phi, demen, lostkids, edge5, mew); snork/accel_def3/pangdx were green on the same composition minus echelon earlier the same night but were not re-run on the exact final build"
+  },
+  "replay_quality_checks": "mirror-win replay: zero self-destructs, zero failed scout waves, no SP hoard (13-22 SP), decisive wave = 21 scouts with 726 total shield",
+  "production_timing": {
+    "constraint": "~1 CPU thread, 5s soft turn limit",
+    "pinned_single_core_smoke": "results/v88-package-pinned-smoke (packaged copy, taskset + RAYON_NUM_THREADS=1)"
+  }
+}

@@ -1,0 +1,94 @@
+[
+  {
+    "algo1": "baseline",
+    "algo2": "sog_moe",
+    "engine_rc": 0,
+    "final_health": [
+      40.0,
+      -3.0
+    ],
+    "game": 0,
+    "n_breaches": 43,
+    "ok": true,
+    "opponent": "algos/baseline",
+    "p1": {
+      "computation_time_ms": 285,
+      "crashed": false,
+      "mp_destroyed": 57.0,
+      "mp_spent": 134.0,
+      "mp_spoiled": 29.7,
+      "name": "baseline",
+      "points_scored": 43.0,
+      "sp_left": 69.0,
+      "sp_spent": 80.0,
+      "time_damage_taken": 0,
+      "timeout_death": false
+    },
+    "p2": {
+      "computation_time_ms": 2665,
+      "crashed": false,
+      "mp_destroyed": 104.0,
+      "mp_spent": 104.0,
+      "mp_spoiled": 48.2,
+      "name": "sog_moe",
+      "points_scored": 0.0,
+      "sp_left": 67.0,
+      "sp_spent": 154.0,
+      "time_damage_taken": 0,
+      "timeout_death": false
+    },
+    "replay": "strat_zoo/results/sog_moe_smoke3/baseline/p2_0/replays/p1-13-07-2026-20-02-52-1783987372800-214206657.replay",
+    "side": "p2",
+    "timed_out": false,
+    "turns": 37,
+    "wall_s": 10.07,
+    "winner": 1,
+    "workdir": "strat_zoo/results/sog_moe_smoke3/baseline/p2_0"
+  },
+  {
+    "algo1": "sog_moe",
+    "algo2": "baseline",
+    "engine_rc": 0,
+    "final_health": [
+      -3.0,
+      40.0
+    ],
+    "game": 0,
+    "n_breaches": 43,
+    "ok": true,
+    "opponent": "algos/baseline",
+    "p1": {
+      "computation_time_ms": 2662,
+      "crashed": false,
+      "mp_destroyed": 104.0,
+      "mp_spent": 104.0,
+      "mp_spoiled": 48.2,
+      "name": "sog_moe",
+      "points_scored": 0.0,
+      "sp_left": 67.0,
+      "sp_spent": 154.0,
+      "time_damage_taken": 0,
+      "timeout_death": false
+    },
+    "p2": {
+      "computation_time_ms": 275,
+      "crashed": false,
+      "mp_destroyed": 57.0,
+      "mp_spent": 134.0,
+      "mp_spoiled": 29.7,
+      "name": "baseline",
+      "points_scored": 43.0,
+      "sp_left": 69.0,
+      "sp_spent": 80.0,
+      "time_damage_taken": 0,
+      "timeout_death": false
+    },
+    "replay": "strat_zoo/results/sog_moe_smoke3/baseline/p1_0/replays/p1-13-07-2026-20-02-52-1783987372802--525389643.replay",
+    "side": "p1",
+    "timed_out": false,
+    "turns": 37,
+    "wall_s": 10.14,
+    "winner": 2,
+    "workdir": "strat_zoo/results/sog_moe_smoke3/baseline/p1_0"
+  }
+]

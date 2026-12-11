@@ -1,0 +1,20 @@
+[package]
+name = "sim_rs"
+version = "0.1.0"
+edition = "2021"
+description = "Compiled action-phase core for the Terminal simulator (parity with sim/simulator.py)"
+
+[lib]
+name = "sim_rs"
+# cdylib -> importable Python extension; rlib -> unit tests / reuse
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pyo3 = { version = "0.22", features = ["extension-module", "abi3-py39"] }
+rayon = "1.10"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "unwind"   # unwind + catch_unwind at the PyO3 boundary (never abort the Python host)

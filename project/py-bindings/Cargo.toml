@@ -1,0 +1,23 @@
+[package]
+name = "terminal-rs"
+version = "0.1.0"
+edition = "2021"
+
+# Standalone (NOT a member of the rust-algo workspace): the Terminal build
+# servers must never see pyo3. This crate is only built locally/on the
+# training box via maturin.
+[workspace]
+
+[lib]
+name = "terminal_rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.24", features = ["extension-module", "abi3-py39"] }
+engine = { path = "../rust-algo/crates/engine" }
+nn = { path = "../rust-algo/crates/nn" }
+search = { path = "../rust-algo/crates/search" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"

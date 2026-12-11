@@ -1,0 +1,13 @@
+README.md
+*.ps1
+*/documentation/*
+*/.git/*
+__pycache__/*
+*/__pycache__/*
+**/__pycache__/*
+*.pyc
+errorFile*.txt
+params.pretune*.json
+evaluate_local.py
+tests/*
+**/tests/*

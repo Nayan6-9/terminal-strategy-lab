@@ -1,0 +1,11 @@
+README.md
+*.ps1
+__pycache__/*
+*/__pycache__/*
+**/__pycache__/*
+*.pyc
+params.pretune*.json
+tests/*
+**/tests/*
+profiles/*
+value_net.pt

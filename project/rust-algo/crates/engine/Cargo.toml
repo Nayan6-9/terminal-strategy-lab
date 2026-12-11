@@ -1,0 +1,8 @@
+[package]
+name = "engine"
+version = "0.1.0"
+edition = "2021"
+
+# Zero dependencies on purpose: the Terminal build servers must be able to
+# compile this without network access or vendored crates.
+[dependencies]

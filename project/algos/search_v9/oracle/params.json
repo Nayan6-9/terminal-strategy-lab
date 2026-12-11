@@ -1,0 +1,202 @@
+{
+  "_doc": "search_v8 matrix-game params: search_v7 base plus lambda_floor for (1-lambda)*EV_belief + lambda*belief-independent worst_case over the explicit threat set.",
+  "value": {
+    "hp_weight": 100.0,
+    "struct_weight": 2.6733,
+    "resource_weight": 0.0,
+    "breach_weight": 43.855,
+    "support_synergy_weight": 0.0,
+    "support_synergy_cap": 8,
+    "sat_threshold": 10.0,
+    "race_weight": 6.1954,
+    "fortress_relax": 2.1471,
+    "fortress_turret_thresh": 8,
+    "lane_weight": 0.0,
+    "lane_contig_bonus": 0.5,
+    "struct_coeff": {
+      "wall": [
+        3.3905,
+        6.0
+      ],
+      "support": [
+        0.5,
+        10.0
+      ],
+      "turret": [
+        2.0,
+        12.0
+      ]
+    }
+  },
+  "enumeration": {
+    "max_candidates": 96,
+    "scout_size_fracs": [
+      1.0,
+      0.5
+    ],
+    "demolisher_frac": 1.0,
+    "interceptor_frac": 1.0,
+    "mixed_demo_count": 2,
+    "min_attack_mp": 1.0,
+    "sp_reserve": 0.0,
+    "launchers_center": [
+      [
+        13,
+        0
+      ],
+      [
+        14,
+        0
+      ]
+    ],
+    "launchers_wide": [
+      [
+        7,
+        6
+      ],
+      [
+        20,
+        6
+      ]
+    ],
+    "twoprong": [
+      [
+        13,
+        0
+      ],
+      [
+        14,
+        0
+      ]
+    ]
+  },
+  "opponent": {
+    "phase1_samples": 1,
+    "phase2_samples": 6,
+    "adversarial": true,
+    "pred_def_max_turrets": 11,
+    "pred_def_min_turrets": 1,
+    "pred_density_frac": 0.5666,
+    "fortress_turret_thresh": 8,
+    "sample_scout_shield": 0.0,
+    "n_lane_samples": 3,
+    "forecast_turns": 3,
+    "flood_min_scouts": 8,
+    "opp_attack_mp_frac": 0.9,
+    "opp_launchers": [
+      [
+        13,
+        27
+      ],
+      [
+        14,
+        27
+      ],
+      [
+        7,
+        21
+      ],
+      [
+        20,
+        21
+      ]
+    ],
+    "corner_ping_scouts": 1,
+    "belief_weights": {
+      "prior_br_lane": 0.42,
+      "prior_none": 0.42,
+      "bank": 0.18,
+      "scout_lane": 0.1,
+      "demo_depth": 0.08,
+      "both_corner_ping": 0.05,
+      "maxmp_wave": 0.07,
+      "forecast_flood": 0.04
+    }
+  },
+  "search": {
+    "phase2_top_n": 24,
+    "watchdog_frac": 0.6,
+    "max_rollouts": 2500,
+    "maximin_weight": 0.6,
+    "depth2_enable": true,
+    "depth2_top_n": 10,
+    "depth2_top_n_python": 2,
+    "depth2_blend": 0.6,
+    "seed": 1337,
+    "lambda_floor": 0.0
+  },
+  "defense_bias": {
+    "enable": true,
+    "neutral_turret_pressure": 1.05,
+    "neutral_wall_pressure": 10.0,
+    "turret_weight": 0.75,
+    "wall_weight": 0.25,
+    "max_bias": 1.0,
+    "lambda_floor_add": 0.65,
+    "lambda_floor_cap": 0.55,
+    "cannon_threshold_add": 0.0,
+    "own_struct_survival_add": 0.35,
+    "double_oracle_br_min_bias": 0.05,
+    "full_mp_lane_min_bias": 0.05,
+    "v7_maximin_mode": true
+  },
+  "offense": {
+    "cannon_base_income_mult": 2.5329,
+    "cannon_escalation_income_mult": 0.0,
+    "cannon_max_income_mult": 4.086,
+    "cannon_commit_frac": 0.5689,
+    "cannon_min_scouts": 6,
+    "cannon_min_income_mult": 1.5,
+    "cannon_corridor": 1,
+    "cannon_upgraded": false,
+    "cannon_disposable": true,
+    "bank_suppress_pokes": true
+  },
+  "jpaulson": {
+    "enable": true,
+    "detect_upgraded_afford_frac": 0.375,
+    "detect_turret_afford_frac": 0.2,
+    "detect_support_afford_frac": 0.1,
+    "detect_dump_projected_frac": 0.35,
+    "detect_dump_min_income_mult": 2.0,
+    "detect_min_dumps": 2,
+    "detect_max_turn": 24,
+    "channel_turrets": [],
+    "intercept_tiles": [
+      [
+        13,
+        0
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        15,
+        1
+      ]
+    ],
+    "intercept_base": 6,
+    "intercept_per_mp": 0.5,
+    "intercept_max": 20,
+    "intercept_reserve_mp": 0.0,
+    "demo_enable": false,
+    "demo_tiles": [
+      [
+        14,
+        0
+      ],
+      [
+        13,
+        0
+      ]
+    ],
+    "demo_min_surplus_mp": 9.0,
+    "demo_count": 4,
+    "demo_every": 3
+  }
+}

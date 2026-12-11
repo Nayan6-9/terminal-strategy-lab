@@ -1,0 +1,9 @@
+{
+  "search": {
+    "deadline_s": 0.05,
+    "turn_budget_cap_s": 0.05,
+    "max_depth": 2,
+    "cfr_sweeps": 96,
+    "expansion_budget": 8
+  }
+}

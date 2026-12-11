@@ -1,0 +1,47 @@
+{
+  "_doc": "ALL tunable knobs for search_v1 (the CMA-ES optimizer surface). Loaded at algo start. Stats/costs are NOT here (read from live config); only strategy weights, caps, and budgets. HP weight anchored at 100 (turn-100 HP tiebreak).",
+
+  "value": {
+    "hp_weight": 100.0,
+    "struct_weight": 1.0,
+    "resource_weight": 0.5,
+    "breach_weight": 25.0,
+    "support_synergy_weight": 2.0,
+    "support_synergy_cap": 8,
+    "sat_threshold": 10.0,
+    "struct_coeff": {
+      "wall":    [1.5, 6.0],
+      "support": [0.5, 10.0],
+      "turret":  [4.0, 12.0]
+    }
+  },
+
+  "enumeration": {
+    "max_candidates": 64,
+    "scout_size_fracs": [1.0, 0.5],
+    "demolisher_frac": 1.0,
+    "interceptor_frac": 1.0,
+    "mixed_demo_count": 2,
+    "min_attack_mp": 3.0,
+    "sp_reserve": 0.0,
+    "launchers_center": [[13, 0], [14, 0]],
+    "launchers_wide": [[7, 6], [20, 6]],
+    "twoprong": [[13, 0], [14, 0]]
+  },
+
+  "opponent": {
+    "phase1_samples": 1,
+    "phase2_samples": 5,
+    "adversarial": true,
+    "pred_def_max_turrets": 2,
+    "opp_attack_mp_frac": 0.9,
+    "opp_launchers": [[13, 27], [14, 27], [7, 21], [20, 21]]
+  },
+
+  "search": {
+    "phase2_top_n": 14,
+    "watchdog_frac": 0.60,
+    "max_rollouts": 400,
+    "seed": 1337
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_doc": "Student-of-Games prototype knobs. Game stats/costs/income remain in the live config.",
+  "search": {
+    "seed": 1337,
+    "n_candidates": 28,
+    "max_rollouts": 220,
+    "cfr_sweeps": 24,
+    "cfr_regret_clip": 1000000.0,
+    "policy_weight": 0.12,
+    "forward_top_k": 3,
+    "expansion_budget": 3,
+    "max_depth": 2,
+    "forward_weight": 0.16,
+    "max_frames": 200,
+    "deadline_s": 6.5,
+    "final_policy": "argmax",
+    "sample_vs_argmax": "argmax",
+    "turn_budget_cap_s": 6.5,
+    "cannon_income_multiple": 3.0
+  },
+  "experts": {
+    "strategy_set": "all",
+    "restricted": false
+  },
+  "enumeration": {"max_candidates": 28, "min_attack_mp": 2.0, "mixed_demo_count": 2},
+  "opponent": {"adversarial": true, "n_lane_samples": 2},
+  "value": {"value_net_weight": 0.5, "value_scale": 4000.0},
+  "safety": {
+    "max_mobiles_per_player": 160,
+    "submit_reserve_s": 0.75,
+    "alarm_reserve_s": 0.25,
+    "max_turn_budget_s": 6.5
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "_doc": "Historical algorithm-lineage index. Paths may be runnable, but this file does not prove runtime compatibility, simulator parity, result validity, or competitive strength; see results/repo_cleanup_audit.md.",
+  "_provenance_status": "Notes and labels are historical working claims. Numeric win rates, ranks, and promotion labels require a retained command, config hash, seed policy, raw output, and result manifest before they are treated as verified.",
+  "ours": {
+    "baseline": {
+      "path": "algos/baseline",
+      "kind": "ours",
+      "note": "hardened heuristic floor (corner turrets + reactive defense + MP-banked offense)"
+    },
+    "search_v1": {
+      "path": "algos/search_v1",
+      "kind": "ours",
+      "note": "first search agent (enumerate->sim->max-EV); 11% vs elite"
+    },
+    "search_v2": {
+      "path": "algos/search_v2",
+      "kind": "ours",
+      "note": "+10 elite-analysis fixes (funnel fortress, maximin lanes, shielded cannon)"
+    },
+    "search_v3": {
+      "path": "algos/search_v3",
+      "kind": "ours",
+      "note": "+vendored compiled core + depth-2 lookahead"
+    },
+    "search_v4": {
+      "path": "algos/search_v4",
+      "kind": "ours",
+      "note": "+lethal shielded-cannon offense + CMA-ES tuned; 91% #2"
+    },
+    "search_v5": {
+      "path": "algos/search_v5",
+      "kind": "ours",
+      "note": "+gated anti-jpaulson interceptor counter; 96.7% #1"
+    },
+    "search_v6": {
+      "path": "algos/search_v6",
+      "kind": "ours",
+      "note": "config-relative reparam + domain-randomized tuning (config-robust base)"
+    },
+    "search_v7": {
+      "path": "algos/search_v7",
+      "kind": "ours",
+      "note": "v6 base + v5 gate (best-of-both); 96.3% #1"
+    },
+    "search_v8": {
+      "path": "algos/search_v8",
+      "kind": "ours",
+      "note": "matrix-game reformulation experiment (lambda-floor frontier)"
+    },
+    "search_v8_l00": {
+      "path": "algos/search_v8_l00",
+      "kind": "ours",
+      "note": "matrix game, floor OFF (lambda=0); #1 100% in-pool"
+    },
+    "search_v8_l00_cr": {
+      "path": "algos/search_v8_l00_cr",
+      "kind": "ours",
+      "note": "+config-relative anti-jpaulson detector (0-FP, strength wash)"
+    },
+    "search_v8_l00_def": {
+      "path": "algos/search_v8_l00_def",
+      "kind": "ours",
+      "note": "+config-relative defense-hardening; #1 96.3%, most robust"
+    },
+    "search_v8_l00_hard": {
+      "path": "algos/search_v8_l00_hard",
+      "kind": "ours",
+      "note": "hardened _def (adversarial audit: fixed TLE-forfeit + 2 crit); 36-0 gate"
+    },
+    "search_v8_l00_hard2": {
+      "path": "algos/search_v8_l00_hard2",
+      "kind": "ours",
+      "note": "corner-seal fix experiment (lateral trade)"
+    },
+    "search_v8_l00_hard3": {
+      "path": "algos/search_v8_l00_hard3",
+      "kind": "ours",
+      "note": "CMA-ES-retuned over widened gate; 13/15"
+    },
+    "search_v8_l00_hard5": {
+      "path": "algos/search_v8_l00_hard5",
+      "kind": "ours",
+      "note": "gate redesign closed jpaulson_main; 14/15 = SUBMISSION"
+    },
+    "search_v8_l00_rnr": {
+      "path": "algos/search_v8_l00_rnr",
+      "kind": "ours",
+      "note": "Restricted-Nash-Response/DBR experiment (rejected; tau=0 control)"
+    },
+    "search_v8_l03": {
+      "path": "algos/search_v8_l03",
+      "kind": "ours",
+      "note": "matrix game lambda=0.3 variant"
+    },
+    "search_v8_l06": {
+      "path": "algos/search_v8_l06",
+      "kind": "ours",
+      "note": "lambda=0.6 variant"
+    },
+    "search_v8_l10": {
+      "path": "algos/search_v8_l10",
+      "kind": "ours",
+      "note": "lambda=1.0 (pure worst-case) variant"
+    },
+    "search_v9": {
+      "path": "algos/search_v9",
+      "kind": "ours",
+      "note": "_def + config-relative detector merge (rejected, weaker)"
+    },
+    "sparring": {
+      "path": "algos/sparring",
+      "kind": "ours",
+      "note": "scratch sparring algo"
+    },
+    "starter": {
+      "path": "algos/starter",
+      "kind": "ours",
+      "note": "pristine C1 starter algo (sparring baseline)"
+    }
+  }
+}

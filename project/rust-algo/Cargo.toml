@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/engine",
+    "crates/nn",
+    "crates/search",
+    "crates/bot",
+]
+
+# NOTE: no `panic = "abort"` -- the bot catches panics per turn and plays a
+# fallback deployment instead of forfeiting the match.
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+
+[profile.release.package."*"]
+opt-level = 3
