@@ -19,9 +19,6 @@ These records establish the uploads and documentation contributions. An upload c
 
 Tiger and Rian made substantial contributions throughout the original repository. The main CFR agent, simulator, and extensive experiments should be described as team work unless a more specific contribution is independently documented.
 
-## Public snapshot preparation
-
-The public export was organized as follows: reviewer documentation, directory organization, removal of external opponent implementations and generated clutter, anonymization of local machine paths, and a clearer missing-opponent error in the benchmark runner. This cleanup does not represent new competition-era algorithm development.
 
 ## External foundations
 
