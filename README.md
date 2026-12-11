@@ -49,5 +49,3 @@ Internal project paths were retained under `project/` so existing imports remain
 ## Provenance and publication scope
 
 Based on team source commit `98c2f7327236058e53193421894503d120114647` from `TigerCodeHub/TerminalAlgo2026`. The public repository starts with a curated snapshot; the original private history has not been published. See [publication notes](docs/PUBLICATION.md) for exclusions.
-
-This is a collaborative project, not a claim of sole authorship by any one team member. The Terminal starter kit, `gamelib`, and game engine are Correlation One dependencies, not team inventions. Their existing [license notice](License.md) is preserved; no new blanket MIT license is asserted for this repository.
