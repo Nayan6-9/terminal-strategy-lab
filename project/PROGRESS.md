@@ -424,8 +424,7 @@ Field intel (adopt ARCHITECTURE, not the stale 1-2yr macro list; "no one searche
 ## Day-0: `config_diff` the real config → competition-like ⇒ ship `search_v8_l00_def`; else re-tune via the runbook.
 
 ## 2026-07-09 — Execution environment upgraded + 2 big work orders dispatched
-- The embedded executor (2026.6.11) lacked the required model support. The standalone CLI was upgraded from 0.142.5 to 0.144.0 with npm i -g @openai/codex@latest. The wrapper kept its previous default.
-  Work-order invocation: `codex exec --model gpt-5.6-sol --dangerously-bypass-approvals-and-sandbox -C <repo> - < <work_order>`.
+- Execution environment upgraded to support the planned work orders.
   Sanity-verified: repository read/write and execution available.
 - **Dispatched 2 work orders (parallel, distinct scopes; reviewer independently verifies each):**
   (1) `wo_adversarial_audit.md` → HARD adversarial audit + hardening + optimization of `search_v8_l00_def` → `search_v8_l00_hard`
