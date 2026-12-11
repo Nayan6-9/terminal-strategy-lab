@@ -15,10 +15,6 @@ The original history records these commits under Nayan's account:
 | `6728bc7` | Added the variants file |
 | `2cf20a6` | Uploaded the `var_z` package |
 
-These records establish the uploads and documentation contributions. An upload commit does not by itself establish that its author independently wrote every file in the package. Nayan also reports proposing CFR-based bots; that is a personal account, distinct from what commit metadata alone establishes.
-
-Tiger and Rian made substantial contributions throughout the original repository. The main CFR agent, simulator, and extensive experiments should be described as team work unless a more specific contribution is independently documented.
-
 
 ## External foundations
 
