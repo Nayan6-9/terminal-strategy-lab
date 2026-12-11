@@ -9,7 +9,7 @@ The main agent uses a small, simulated payoff matrix to compare deployment plans
 | Read | Purpose |
 | --- | --- |
 | [Reviewer guide](docs/REVIEWER_GUIDE.md) | A short route through the implementation |
-| [Contributions and provenance](docs/CONTRIBUTIONS.md) | Team credits, Nayan's documented contributions |
+| [Contributions and provenance](docs/CONTRIBUTIONS.md) | Team credits, documented contributions |
 | [Evaluation notes](docs/EVALUATION.md) | What the recorded tests establish and their limits |
 | [Main agent](project/strat_zoo/cfr2_flood/) | Latest main strategy source in this snapshot |
 | [Mutant generator](project/mutant_creator/) | Parameterized strategy variants and replay generation tooling |
